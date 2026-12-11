@@ -1,0 +1,260 @@
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.85);
+  backdrop-filter: blur(8px); 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+.modal-caixa {
+  background: #0d0d0d;
+  border: 1px solid #333333;
+  box-shadow: 0 0 30px rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  padding: 32px 24px;
+  width: 90%;
+  max-width: 400px;
+  color: #ffffff;
+  animation: surgir 0.4s ease-out;
+}
+
+@keyframes surgir {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+.modal-titulo {
+  margin: 0 0 8px 0;
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: #ffffff;
+}
+
+.modal-subtitulo {
+  margin: 0 0 24px 0;
+  font-size: 14px;
+  color: #a0a0a0;
+  line-height: 1.4;
+}
+
+
+.modal-abas {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.aba {
+  flex: 1;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #2a2a2a;
+  background: #161616;
+  color: #888888;
+  font-weight: 700;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.aba.ativa {
+  background: #ffffff;
+  color: #000000;
+  border-color: #ffffff;
+}
+
+
+.campo-grupo {
+  margin-bottom: 16px;
+  text-align: left;
+}
+
+.campo-grupo label {
+  display: block;
+  font-size: 13px;
+  color: #cccccc;
+  margin-bottom: 6px;
+}
+
+.campo-grupo input {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid #333333;
+  background: #141414;
+  color: #ffffff;
+  font-size: 15px;
+  box-sizing: border-box;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.campo-grupo input:focus {
+  border-color: #ffffff;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.2);
+}
+
+
+.btn-principal {
+  width: 100%;
+  padding: 14px;
+  margin-top: 8px;
+  border-radius: 10px;
+  border: none;
+  background: #ffffff;
+  color: #000000;
+  font-size: 15px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  transition: transform 0.15s, background 0.2s;
+}
+
+.btn-principal:hover {
+  background: #e0e0e0;
+  transform: translateY(-1px);
+}
+
+.modal-aviso {
+  margin: 20px 0 0 0;
+  font-size: 12px;
+  color: #666666;
+  line-height: 1.4;
+}
+
+body {
+   background-color: #000;
+   color: #fff;
+   font-family: "Times New Roman", Times, serif;
+   margin: 0;
+   padding: 0;
+}
+
+.pagina-titulos {
+   background-image: linear-gradient(rgba(0, 0, 0, 0.72), rgba(0, 0, 0, 0.72)), url("../img/trofeu.png");
+   background-size: cover;
+   background-position: center center;
+   background-repeat: no-repeat;
+   background-attachment: fixed;
+}
+
+.pagina-estadio {
+   background-color: #000;
+}
+
+#menu-topo {
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   gap: 30px;
+   padding: 16px 20px;
+   background-color: rgba(0, 0, 0, 0.85);
+}
+
+#menu-topo a,
+#menu-topo a:visited {
+   color: #fff;
+   font-size: 18px;
+   text-transform: uppercase;
+   text-decoration: underline;
+   text-shadow: 0 2px 10px rgba(0, 0, 0, 0.95);
+}
+
+#menu-topo a:hover {
+   color: #0400ff;
+}
+
+#principal {
+   text-align: center;
+}
+
+#principal h4 {
+   color: #fff;
+   font-size: 50px;
+   font-weight: bold;
+   letter-spacing: 25px;
+   margin: 80px 0 60px;
+}
+
+#faixa {
+   display: flex;
+   justify-content: center;
+   align-items: flex-start;
+   gap: 40px;
+   padding: 0 40px 60px;
+}
+
+#faixa img {
+   width: 495px;
+   display: block;
+}
+
+#rec,
+#jogadores {
+   flex: 1;
+   max-width: 420px;
+   text-align: left;
+   color: #fff;
+}
+
+#rec h2,
+#jogadores h2 {
+   color: #fff;
+   font-size: 32px;
+}
+
+#rec p,
+#jogadores li {
+   color: #fff;
+   font-size: 18px;
+   line-height: 1.6;
+}
+
+#titulo-pagina {
+   color: #fff;
+   text-align: center;
+   font-size: 52px;
+   margin: 30px 0 15px;
+   text-shadow: 0 2px 10px rgba(0, 0, 0, 0.95);
+}
+
+#conquistas {
+   text-align: center;
+   padding-top: 5px;
+   padding-bottom: 40px;
+}
+
+.subtitulo {
+   color: #fff;
+   font-size: 42px;
+   margin: 22px 0 6px;
+   text-align: center;
+   padding-top: 0;
+   text-shadow: 0 2px 10px rgba(0, 0, 0, 0.95);
+}
+
+#conquistas p,
+#conquistas li {
+   color: #fff;
+   font-size: 24px;
+   line-height: 1.45;
+   margin: 2px 0;
+   text-shadow: 0 2px 10px rgba(0, 0, 0, 0.95);
+}
+
+#conquistas ul {
+   list-style-position: inside;
+   padding-left: 0;
+   margin: 4px 0 12px;
+}
